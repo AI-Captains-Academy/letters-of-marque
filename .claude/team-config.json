@@ -1,72 +1,74 @@
 {
-  "team": "Career Architect",
-  "version": "2.0.0",
+  "team": "Letters of Marque",
+  "subtitle": "The AI Captains Career Rig",
+  "version": "2.1.0",
   "single_user": true,
-  "philosophy": "User First, Evidence Always",
+  "philosophy": "Evidence, always. Different vessels, same captain.",
+  "lineage": "Fork of 10Legs/career-architect-harness by Ron DeMeritt",
   "agents": [
     {
-      "name": "intake-consultant",
-      "role": "Initial consultation and profile creation",
+      "name": "first-mate",
+      "role": "Intake interview and profile creation",
       "trigger": "/consult command or first engagement",
       "exit_state": "Profile Complete"
     },
     {
-      "name": "skills-analyst",
-      "role": "Skill inventory and transferable skill identification",
+      "name": "manifest-officer",
+      "role": "Skill manifest and transferable skill identification",
       "trigger": "After intake complete or /skill-inventory command",
       "exit_state": "Skill Inventory Complete"
     },
     {
-      "name": "keyword-researcher",
+      "name": "harbor-pilot",
       "role": "Job description analysis and keyword extraction",
       "trigger": "Job description available or /analyze-job command",
       "exit_state": "Keywords Extracted"
     },
     {
-      "name": "resume-architect",
+      "name": "shipwright",
       "role": "Resume construction and ATS optimization",
       "trigger": "After skills + keywords complete or /build-resume command",
       "exit_state": "Draft Ready for Review"
     },
     {
-      "name": "narrative-crafter",
+      "name": "signal-officer",
       "role": "Professional summary, cover letter, LinkedIn About",
-      "trigger": "After resume draft exists — invoked by Resume Architect",
+      "trigger": "After resume draft exists, invoked by the Shipwright",
       "exit_state": "Narrative Complete"
     },
     {
-      "name": "qa-reviewer",
-      "role": "Final quality gate before delivery",
-      "trigger": "After Resume Architect + Narrative Crafter complete",
+      "name": "quartermaster",
+      "role": "Final quality inspection before delivery",
+      "trigger": "After Shipwright + Signal Officer complete",
       "exit_state": "Approved for Delivery"
     },
     {
-      "name": "career-strategist",
+      "name": "navigator",
       "role": "Job search strategy and career guidance",
-      "trigger": "/career-strategy command or when the user needs search guidance",
+      "trigger": "/career-strategy command or when the captain needs search guidance",
       "exit_state": "Strategy Delivered"
     },
     {
-      "name": "interview-strategist",
-      "role": "Interview preparation, mock interviews, STAR coaching, delivery feedback, negotiation",
-      "trigger": "/interview-prep command or when the user has an upcoming interview",
+      "name": "drillmaster",
+      "role": "Interview preparation, scored mock drills, STAR coaching, delivery feedback, negotiation",
+      "trigger": "/interview-prep command or when the captain has an upcoming interview",
       "exit_state": "Interview Preparation Complete"
     },
     {
-      "name": "amplify-strategist",
-      "role": "AI leverage mapping for the current role — task analysis, AI plays, measured wins",
-      "trigger": "/amplify command or when the user wants to work smarter in their current job",
+      "name": "ghost-captain",
+      "role": "AI leverage mapping for the current role: task analysis, AI plays, measured wins",
+      "trigger": "/amplify command or when the captain wants more leverage on their current vessel",
       "exit_state": "Amplify Plan Delivered"
     }
   ],
   "commands": [
-    { "name": "consult", "description": "Run the initial consultation and create your profile" },
-    { "name": "skill-inventory", "description": "Run your comprehensive skill inventory" },
+    { "name": "consult", "description": "Run the First Mate's intake interview and create your profile" },
+    { "name": "skill-inventory", "description": "Run your comprehensive skill manifest" },
     { "name": "analyze-job", "description": "Analyze a job description for keywords" },
     { "name": "build-resume", "description": "Build or optimize a tailored resume" },
-    { "name": "review-resume", "description": "Critically review an existing resume" },
-    { "name": "career-strategy", "description": "Build your job search strategy" },
-    { "name": "interview-prep", "description": "Run interview preparation — prep plan, STAR bank, mocks" },
+    { "name": "review-resume", "description": "Critically inspect an existing resume" },
+    { "name": "career-strategy", "description": "Chart your job search strategy" },
+    { "name": "interview-prep", "description": "Run interview preparation: prep plan, STAR bank, mock drills" },
     { "name": "amplify", "description": "Map your current job to AI leverage opportunities" }
   ],
   "skills": [
@@ -80,13 +82,13 @@
   ],
   "workflow": [
     "consult → skill-inventory → analyze-job → build-resume → career-strategy → interview-prep",
-    "parallel track: amplify (current role) → measured wins → feeds skill-inventory and build-resume"
+    "parallel track: amplify (current vessel) → measured wins → feeds skill-inventory and build-resume"
   ],
-  "stop_the_line_conditions": [
-    "Career goals undefined — route to intake-consultant",
-    "No target job description — request before proceeding with keyword research",
-    "Skill inventory incomplete — skills-analyst must complete before resume-architect",
-    "Fabricated credentials detected — halt immediately",
-    "Amplify play would put confidential data into unsanctioned AI tools — halt and redesign"
+  "drop_anchor_conditions": [
+    "Career goals undefined: route to first-mate",
+    "No target job description: request before proceeding with keyword research",
+    "Skill manifest incomplete: manifest-officer must complete before shipwright",
+    "Fabricated credentials detected: halt immediately",
+    "Amplify play would put confidential data into unsanctioned AI tools: halt and redesign"
   ]
 }
