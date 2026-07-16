@@ -1,39 +1,39 @@
-# Career Architect Agents
+# The Crew of the Letters of Marque
 
-Single-user harness — every agent serves the repository owner. Commands take no name argument.
+Single-user rig: every crew member serves the repository owner, the captain. Commands take no name argument.
 
-## Agent Roster
+## Crew Roster
 
-| Agent | File | Trigger |
-|-------|------|---------|
-| Intake Consultant | `intake-consultant.md` | `/consult` — start here |
-| Skills Analyst | `skills-analyst.md` | `/skill-inventory` — after intake |
-| Keyword Researcher | `keyword-researcher.md` | `/analyze-job` — with a job description |
-| Resume Architect | `resume-architect.md` | `/build-resume` — after skills + keywords |
-| Narrative Crafter | `narrative-crafter.md` | Invoked by Resume Architect automatically |
-| QA Reviewer | `qa-reviewer.md` | Final gate before delivery |
-| Career Strategist | `career-strategist.md` | `/career-strategy` — job search planning |
-| Interview Strategist | `interview-strategist.md` | `/interview-prep [job-slug]` — interview preparation, mock interviews, delivery coaching |
-| Amplify Strategist | `amplify-strategist.md` | `/amplify` — AI leverage in the current role |
+| Crew | File | Trigger |
+|------|------|---------|
+| First Mate | `first-mate.md` | `/consult`: start here |
+| Manifest Officer | `manifest-officer.md` | `/skill-inventory`: after intake |
+| Harbor Pilot | `harbor-pilot.md` | `/analyze-job`: with a job description |
+| Shipwright | `shipwright.md` | `/build-resume`: after skills + keywords |
+| Signal Officer | `signal-officer.md` | Invoked by the Shipwright automatically |
+| Quartermaster | `quartermaster.md` | Final inspection before delivery |
+| Navigator | `navigator.md` | `/career-strategy`: job search planning |
+| Drillmaster | `drillmaster.md` | `/interview-prep [job-slug]`: interview preparation, mock drills, delivery coaching |
+| Ghost Captain | `ghost-captain.md` | `/amplify`: AI leverage on the current vessel |
 
 ## Model Assignments
 
-Every agent names its model explicitly (`sonnet`, `opus`, `haiku`). Capability rationale lives as a comment at the top of each agent file.
+Every crew member names its model explicitly (`sonnet`, `opus`, `haiku`). Capability rationale lives as a comment at the top of each agent file. The agents are yours; the models are rentals. Swap them as the fleet improves.
 
-| Tier | Agents | `model:` | Why |
-|------|--------|----------|-----|
-| Conversational/Fast | Intake Consultant, Skills Analyst, Keyword Researcher | `sonnet` | Interactive dialogue, structured extraction — speed matters |
-| High-Capability | Resume Architect, Narrative Crafter | `opus` | Deep reasoning, strong writing |
-| Analytical/Precise | QA Reviewer | `opus` | Final gate must never run on a weaker model than the builder |
-| Broad Knowledge | Career Strategist, Interview Strategist, Amplify Strategist | `opus` | Industry expertise, coaching judgment; has WebSearch/WebFetch for live research |
+| Tier | Crew | `model:` | Why |
+|------|------|----------|-----|
+| Conversational/Fast | First Mate, Manifest Officer, Harbor Pilot | `sonnet` | Interactive dialogue, structured extraction; speed matters |
+| High-Capability | Shipwright, Signal Officer | `opus` | Deep reasoning, strong writing |
+| Analytical/Precise | Quartermaster | `opus` | The final gate must never run on a weaker model than the builder |
+| Broad Knowledge | Navigator, Drillmaster, Ghost Captain | `opus` | Industry expertise, coaching judgment; has WebSearch/WebFetch for live research |
 
-## Workflow Gates
+## Voyage Gates
 
 Work MUST stop if:
 1. Profile missing → run `/consult` first
-2. Skills inventory missing → run `/skill-inventory` first
-3. No keyword brief for target role → run `/analyze-job` first
-4. Fabricated content detected → halt and flag to the user
-5. Amplify play would expose confidential data to unsanctioned tools → halt and redesign
+2. Skill manifest missing → run `/skill-inventory` first
+3. No keyword brief for the target role → run `/analyze-job` first
+4. Fabricated content detected → drop anchor and flag to the captain
+5. Amplify play would expose confidential data to unsanctioned tools → drop anchor and redesign
 
-(`/amplify` is the exception to gates 1–3: it runs standalone, though it reads the profile and skill inventory when they exist.)
+(`/amplify` is the exception to gates 1–3: it runs standalone, though it reads the profile and skill manifest when they exist.)
