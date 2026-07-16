@@ -1,31 +1,31 @@
 ---
-description: Build your comprehensive job search strategy and career action plan
+description: Chart your comprehensive job search strategy and career action plan
 allowed-tools: [Task, Read, Write, Edit, Glob]
 ---
 
-You are building a job search strategy for a Career Architect user.
+You are charting a job search strategy for the captain of this rig.
 
 ## Pre-Flight
 
-1. Verify user profile: `profile/profile.md`
+1. Verify the captain's profile: `profile/profile.md`
    - If missing, run `/consult` first
 
-2. Verify skills inventory: `profile/skills.md`
+2. Verify the skill manifest: `profile/skills.md`
    - Recommended but not blocking
 
-3. Check for analyzed job targets in `job-targets/` to inform company list
+3. Check for analyzed job targets in `vessels/` to inform the company list
 
 ## Execution
 
-Invoke the **Career Strategist** agent to deliver:
+Invoke the **navigator** agent to deliver:
 
-1. **Job Search Channel Strategy** — Which channels to prioritize for this user's specific profile, industry, and level
-2. **Target Company List** — Dream / Target / Safety tier companies
-3. **Networking Activation Plan** — Warm network, cold outreach framework, LinkedIn tactics
-4. **LinkedIn Profile Optimization** — Headline formula, key sections to update
-5. **Interview Preparation Framework** — STAR story bank, research protocol
-6. **Salary Negotiation Guidance** — Market research approach, scripts, package negotiation
-7. **30-Day Action Plan** — Weekly activities with specific targets
+1. **Job Search Channel Strategy**: which channels to prioritize for this captain's specific profile, industry, and level
+2. **Target Vessel List**: Dream / Target / Safety tier companies
+3. **Networking Activation Plan**: warm network, cold outreach framework, LinkedIn tactics
+4. **LinkedIn Profile Optimization**: headline formula, key sections to update
+5. **Interview Preparation Framework**: STAR story bank, research protocol
+6. **Salary Negotiation Guidance**: market research approach, scripts, package negotiation
+7. **30-Day Action Plan**: weekly activities with specific targets
 
 ## Output
 
@@ -33,7 +33,7 @@ Save to: `profile/job-search-strategy.md`
 
 ## Success Criteria
 
-- [ ] Priority channels ranked for this user specifically
+- [ ] Priority channels ranked for this captain specifically
 - [ ] Target company list with all three tiers
 - [ ] Outreach templates provided
 - [ ] STAR story inventory started
@@ -42,6 +42,6 @@ Save to: `profile/job-search-strategy.md`
 ## Delivery
 
 Present the strategy conversationally:
-- Explain *why* each recommendation fits this user's specific situation
+- Explain *why* each recommendation fits the captain's specific situation
 - Be honest about what will be hard and what needs to be built
-- Prioritize ruthlessly — a focused search beats a scattered one
+- Prioritize ruthlessly. A focused search beats a scattered one

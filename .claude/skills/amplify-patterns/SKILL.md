@@ -1,6 +1,6 @@
 ---
 name: amplify-patterns
-description: Frameworks for mapping a job's tasks to AI leverage opportunities — task taxonomy, automate/augment/human-core classification, impact-effort prioritization, measurement, and governance guardrails. Invoke when building an AI leverage plan for the user's current role.
+description: Frameworks for mapping a job's tasks to AI leverage opportunities — task taxonomy, automate/augment/human-core classification, impact-effort prioritization, measurement, and governance guardrails. Invoke when building an AI leverage plan for the captain's current role.
 allowed-tools: Read, Glob
 ---
 
@@ -106,6 +106,6 @@ redirecting capacity to client strategy work that grew account revenue 18%"
 
 1. **Policy first**: know the company AI policy before any play touches company data; unknown policy = ask, don't assume
 2. **Data classification**: customer PII, financials, trade secrets, regulated data NEVER enter unsanctioned tools; anonymize or use approved enterprise tools
-3. **Verify before it ships**: AI output is a draft until a human validates it; the user owns every error regardless of source
+3. **Verify before it ships**: AI output is a draft until a human validates it; the captain owns every error regardless of source
 4. **Disclosure where required**: regulated professions, academic work, and some client contracts require disclosing AI assistance
 5. **Skill retention**: automate the task, keep the skill — periodically do it manually to stay sharp enough to catch AI mistakes
