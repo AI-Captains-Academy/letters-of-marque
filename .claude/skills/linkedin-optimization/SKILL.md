@@ -2,6 +2,7 @@
 name: linkedin-optimization
 description: LinkedIn profile optimization for recruiter visibility, keyword ranking, and professional impression. Invoke when advising on LinkedIn strategy or writing LinkedIn content.
 allowed-tools: Read, Glob
+user-invocable: false
 ---
 
 # LinkedIn Optimization Skill

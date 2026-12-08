@@ -1,5 +1,5 @@
 ---
-description: Send the Ghost Captain into your current job: a prioritized AI leverage plan to deliver more value and improve your performance
+description: "Send the Ghost Captain into your current job: a prioritized AI leverage plan to deliver more value and improve your performance"
 allowed-tools: [Task, Read, Write, Edit, Glob, WebSearch, WebFetch]
 ---
 

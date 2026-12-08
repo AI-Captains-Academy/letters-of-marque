@@ -1,5 +1,5 @@
 ---
-description: Analyze a job description with the Harbor Pilot: ATS keywords, requirements, and gaps vs. your manifest
+description: "Analyze a job description with the Harbor Pilot: ATS keywords, requirements, and gaps vs. your manifest"
 argument-hint: [job-description-text or filename]
 allowed-tools: [Task, Read, Write, Edit, Glob]
 ---

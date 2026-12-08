@@ -77,6 +77,7 @@ Immediately identify top risks from the gap analysis: resume gaps likely to be p
 
 Generate a tailored plan based on timeline:
 
+- **Triage Plan (3 days or less)**: Highest-probability question types only
 - **1-Week Plan**: Daily focused sessions with escalating difficulty
 - **2-Week Plan**: Deeper coverage across all modules + multiple mock rounds
 

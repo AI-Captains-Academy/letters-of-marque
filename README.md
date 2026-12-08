@@ -7,6 +7,8 @@ Before a captain took a new vessel, they carried papers proving their commission
 Nine crew. One captain. Evidence, always.
 
 > **This is a template repository.** Click **Use this template** to create your own copy, and make it **private**. It holds your personal career data, and your papers are nobody's business but yours.
+>
+> Do not press **Fork**: a fork of a public repository is public.
 
 ---
 
@@ -80,7 +82,7 @@ The rig is a collection of Claude Code primitives wired together:
 - **Crew** (`.claude/agents/`): specialist sub-agent definitions with role playbooks, output templates, and handoff rules
 - **Commands** (`.claude/commands/`): slash commands that run pre-flight prerequisite checks, then call the right crew member
 - **Skills** (`.claude/skills/`): domain expertise modules (ATS rules, bullet formulas, negotiation scripts, AI leverage patterns) that the crew loads as needed; not invoked directly by you
-- **Crew config** (`.claude/team-config.json`): the roster, voyage order, and drop-anchor conditions in machine-readable form
+- **Crew config** (`.claude/team-config.json`): a reference list of the roster, voyage order, and drop-anchor conditions; no command reads it
 
 | Command | What It Does |
 |---------|-------------|
@@ -110,6 +112,8 @@ Each fact lives in exactly one skill. The crew references the skill files rather
 Each slash command runs pre-flight checks against the files earlier legs produced. If a prerequisite is missing, the command drops anchor and routes you to the correct prior step: that's the gating mechanism. `/amplify` is the exception. It runs standalone at any time, though it reads your profile when it exists.
 
 Each analyzed job gets its own `vessels/{slug}/` directory (slug = `{company}-{title}`, kebab-case). `/analyze-job` creates it; every downstream artifact for that vessel lands inside it.
+
+Commands can save files without asking you first: seven of the eight pre-approve `Write` and `Edit` in their `allowed-tools` line. `/review-resume` pre-approves reading only.
 
 ```mermaid
 flowchart TD
@@ -178,6 +182,8 @@ Every file the rig produces:
 | `vessels/{slug}/qa-report.md` | Quartermaster review with APPROVED/REVISION status |
 | `vessels/{slug}/resume.md` | ATS-optimized tailored resume |
 
+The rig writes Markdown. Convert `resume.md` to .docx before you apply.
+
 ## When (which command, which moment)
 
 | Situation | Start Here |
@@ -193,12 +199,26 @@ Every file the rig produces:
 
 Repeat `/analyze-job` + `/build-resume` for each vessel you target. Your profile and skill manifest are reused.
 
+## Requirements
+
+- [Claude Code](https://code.claude.com/docs/en/setup)
+- [Git](https://git-scm.com/downloads)
+- A GitHub account, for the template step
+
 ## Getting Started
 
 1. Click **Use this template** on GitHub → create a **private** repository (it will hold your personal career data)
-2. Clone your copy and open it in Claude Code
-3. Run `/consult` and let the First Mate take it from there
-4. Follow the recommended next step each command gives you
+2. Clone your copy and open it in Claude Code:
+
+   ```bash
+   git clone https://github.com/<you>/<your-repo>.git
+   cd <your-repo>
+   claude
+   ```
+
+3. If you have a current resume, save it as `profile/existing-resume.md`. `/build-resume` and `/review-resume` look for it there
+4. Inside Claude Code, type `/consult` and let the First Mate take it from there
+5. Follow the recommended next step each command gives you
 
 ```
 /consult → /skill-inventory → /analyze-job → /build-resume → /career-strategy → /interview-prep
@@ -226,7 +246,7 @@ Any crew member will drop anchor and halt the voyage if:
 profile/                  # Your profile, skill manifest, strategies, amplify plan
 vessels/                  # One {slug}/ directory per job target: description, keywords,
                           # resume, cover letter, QA report, interview prep
-patterns_library/         # Reusable resume patterns and templates
+patterns_library/         # Empty; yours to fill with resume patterns and templates
 CLAUDE.md                 # The flag, voyage rules, drop-anchor conditions
 ```
 

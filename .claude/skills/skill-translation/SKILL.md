@@ -2,6 +2,7 @@
 name: skill-translation
 description: Framework for identifying latent and transferable skills and translating them into marketable professional assets. Invoke when conducting skill inventories or reframing unconventional experience.
 allowed-tools: Read, Glob
+user-invocable: false
 ---
 
 # Skill Translation Skill

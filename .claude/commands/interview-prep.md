@@ -1,5 +1,5 @@
 ---
-description: Kick off your interview preparation with the Drillmaster: custom prep plan, STAR story bank, scored mock drills, and delivery coaching
+description: "Kick off your interview preparation with the Drillmaster: custom prep plan, STAR story bank, scored mock drills, and delivery coaching"
 argument-hint: [job-slug (optional)]
 allowed-tools: [Task, Read, Write, Edit, Glob]
 ---
