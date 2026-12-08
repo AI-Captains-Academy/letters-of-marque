@@ -2,6 +2,7 @@
 name: career-strategy-patterns
 description: Job search strategy frameworks, networking templates, salary negotiation scripts, and interview preparation patterns. Invoke when building job search plans or advising on career tactics.
 allowed-tools: Read, Glob
+user-invocable: false
 ---
 
 # Career Strategy Patterns Skill

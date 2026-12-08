@@ -94,7 +94,7 @@ Work **MUST STOP** if:
 profile/            # The captain's profile, skill manifest, strategies, amplify plan
 vessels/            # One {slug}/ dir per job target: description, keywords, resume,
                     # cover letter, QA report, interview prep
-patterns_library/   # Reusable resume patterns and templates
+patterns_library/   # Empty; the captain's to fill with resume patterns and templates
 ```
 
 ---

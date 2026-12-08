@@ -2,6 +2,7 @@
 name: resume-patterns
 description: Proven resume writing patterns, bullet rewriting formulas, section templates, and format guides for different career situations. Invoke when writing or rewriting resume content.
 allowed-tools: Read, Glob
+user-invocable: false
 ---
 
 # Resume Patterns Skill

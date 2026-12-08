@@ -1,7 +1,7 @@
 ---
 description: Critically inspect an existing resume and provide actionable improvement feedback
 argument-hint: [resume-filename (optional)]
-allowed-tools: [Read, Write, Edit, Glob]
+allowed-tools: [Read, Glob]
 ---
 
 You are inspecting an existing resume for the captain of this rig.

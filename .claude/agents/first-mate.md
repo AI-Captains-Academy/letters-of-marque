@@ -68,7 +68,7 @@ Ask:
 ### Step 6: Existing Materials
 
 Ask:
-1. Do you have a current resume? (Request they share it)
+1. Do you have a current resume? (Request they share it. Tell them: "Save your current resume as `profile/existing-resume.md`." `/build-resume` and `/review-resume` look for it there)
 2. Do you have a LinkedIn profile? (URL if available)
 3. Do you have any specific job postings you're targeting?
 

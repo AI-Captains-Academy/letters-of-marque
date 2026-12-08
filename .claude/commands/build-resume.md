@@ -76,3 +76,6 @@ Present the resume with a brief explanation of the key decisions made:
 - What keywords were prioritized and why
 - What accomplishments were reframed and how
 - Any gaps flagged and how they were handled
+
+Close with:
+> "The rig writes Markdown. Convert `resume.md` to .docx before you apply."

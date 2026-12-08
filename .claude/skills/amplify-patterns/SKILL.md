@@ -2,6 +2,7 @@
 name: amplify-patterns
 description: Frameworks for mapping a job's tasks to AI leverage opportunities — task taxonomy, automate/augment/human-core classification, impact-effort prioritization, measurement, and governance guardrails. Invoke when building an AI leverage plan for the captain's current role.
 allowed-tools: Read, Glob
+user-invocable: false
 ---
 
 # Amplify Patterns Skill

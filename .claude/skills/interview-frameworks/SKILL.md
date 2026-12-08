@@ -2,6 +2,7 @@
 name: interview-frameworks
 description: Interview preparation frameworks, common question banks, STAR story coaching, and behavioral interview guidance. Invoke when helping the captain prepare for interviews. (Named interview-frameworks to avoid colliding with the /interview-prep command.)
 allowed-tools: Read, Glob
+user-invocable: false
 ---
 
 # Interview Prep Skill

@@ -18,7 +18,7 @@ Single-user rig: every crew member serves the repository owner, the captain. Com
 
 ## Model Assignments
 
-Every crew member names its model explicitly (`sonnet`, `opus`, `haiku`). Capability rationale lives as a comment at the top of each agent file. The agents are yours; the models are rentals. Swap them as the fleet improves.
+Every crew member names its model explicitly (`sonnet` or `opus`). Capability rationale lives as a comment at the top of each agent file. The agents are yours; the models are rentals. Swap them as the fleet improves.
 
 | Tier | Crew | `model:` | Why |
 |------|------|----------|-----|

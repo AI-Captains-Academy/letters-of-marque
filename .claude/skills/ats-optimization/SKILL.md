@@ -2,6 +2,7 @@
 name: ats-optimization
 description: ATS (Applicant Tracking System) optimization rules, formatting requirements, and keyword placement strategies. Invoke when building or reviewing any resume for ATS compliance.
 allowed-tools: Read, Glob
+user-invocable: false
 ---
 
 # ATS Optimization Skill
